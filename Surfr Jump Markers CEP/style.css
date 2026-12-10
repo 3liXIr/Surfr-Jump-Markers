@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; background: #232323; color: #eee; font: 13px/1.5 Arial, sans-serif; }
+h1 { margin: 0 0 12px; font-size: 17px; font-weight: 600; }
+p { margin: 0 0 14px; }
+button { width: 100%; margin: 0 0 8px; padding: 10px 12px; border: 0; border-radius: 4px; background: #4b8df8; color: white; font-size: 13px; font-weight: 600; cursor: pointer; text-align: left; }
+button span { float: right; opacity: .8; font-size: 11px; font-weight: 400; }
+button:hover { background: #3478e5; }
+button:disabled { opacity: .6; cursor: wait; }
+#delete { background: #555; }
+#delete:hover { background: #666; }
+#status { margin-top: 8px; padding-top: 10px; border-top: 1px solid #444; color: #b8d7ff; overflow-wrap: anywhere; }

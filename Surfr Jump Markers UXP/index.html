@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Surfr Jump Markers UXP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Surfr Jump Markers</h1>
+    <p class="intro">Import project media and synchronize source clip markers from a Surfr session.</p>
+    <button id="setup">First setup</button>
+    <button id="sync" class="primary">Add / update jump markers</button>
+    <button id="delete">Delete jump markers</button>
+    <label for="offset">Camera offset (seconds)</label>
+    <input id="offset" type="number" step="0.01" value="0">
+    <p class="hint">The first sync uses 0 seconds. Later syncs ask before applying a correction.</p>
+    <div id="status" role="status">Open and save a Premiere Pro project.</div>
+  </main>
+  <script src="index.js"></script>
+</body>
+</html>
